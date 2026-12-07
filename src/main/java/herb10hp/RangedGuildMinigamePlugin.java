@@ -6,7 +6,6 @@ import lombok.Getter;
 import net.runelite.api.Client;
 import net.runelite.api.events.VarbitChanged;
 import net.runelite.client.Notifier;
-import net.runelite.client.config.ConfigManager;
 import net.runelite.client.eventbus.Subscribe;
 import net.runelite.client.plugins.Plugin;
 import net.runelite.client.plugins.PluginDescriptor;
@@ -52,9 +51,6 @@ public class RangedGuildMinigamePlugin extends Plugin {
 	}
 
 	@Inject
-	private RangedGuildMinigameConfig config;
-
-	@Inject
 	private Client client;
 
 	@Inject
@@ -74,12 +70,6 @@ public class RangedGuildMinigamePlugin extends Plugin {
 	@Override
 	public void shutDown() {
 		overlayManager.remove(overlay);
-	}
-
-	@Provides
-	RangedGuildMinigameConfig provideConfig(ConfigManager configManager)
-	{
-		return configManager.getConfig(RangedGuildMinigameConfig.class);
 	}
 
 	@Subscribe
