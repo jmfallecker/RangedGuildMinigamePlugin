@@ -93,10 +93,6 @@ public class RangedGuildMinigamePlugin extends Plugin {
 
 		if (id == RANGED_GUILD_MINIGAME_TURN) {
 			turn = Math.min(value, 10);
-
-			if (turn == 0 && config.isNotifyOnCompletion()) {
-				notifier.notify("Ranged Guild Minigame is complete.");
-			}
 		}
 		else if (id == RANGED_GUILD_MINIGAME_SCORE) {
 			currentScore = value;
