@@ -14,9 +14,6 @@ public class RangedGuildMinigameOverlay extends Overlay {
     @Inject
     private RangedGuildMinigamePlugin plugin;
 
-    @Inject
-    private RangedGuildMinigameConfig config;
-
     private final PanelComponent panelComponent = new PanelComponent();
 
     @Inject
